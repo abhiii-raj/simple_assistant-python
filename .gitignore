@@ -1,0 +1,156 @@
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!.env.sample
+
+# API Keys and Credentials
+*credentials*.json
+*secrets*.json
+*secret*.json
+*secret*.yaml
+*secret*.yml
+*secret*.properties
+serviceAccountKey.json
+service-account*.json
+
+# Private Keys & Certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*.kdbx
+
+# Secret Directories
+secrets/
+secret/
+.secrets/
+credentials/
+private/
+
+# ==========================================
+# CLOUD CREDENTIALS
+# ==========================================
+.aws/
+.azure/
+.gcloud/
+.config/gcloud/
+.kube/config
+.npmrc
+.pypirc
+.netrc
+
+# ==========================================
+# PYTHON PROJECTS
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ==========================================
+# AI / RAG / LANGCHAIN / MCP PROJECTS
+# ==========================================
+chroma_db/
+chroma/
+.chroma/
+vector_store/
+vector_db/
+faiss_index/
+*.faiss
+*.pkl
+*.pickle
+
+# ==========================================
+# JAVA / SPRING BOOT
+# ==========================================
+target/
+.gradle/
+*.class
+*.jar
+*.war
+
+# Local Spring Boot Configurations
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secret.properties
+application-secret.yml
+application-secret.yaml
+application-secrets.properties
+application-secrets.yml
+application-secrets.yaml
+
+# ==========================================
+# NODE.JS / REACT
+# ==========================================
+node_modules/
+.next/
+.nuxt/
+coverage/
+.npm/
+.yarn/cache/
+
+# ==========================================
+# DATABASE / TERRAFORM
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.auto.tfvars*
+
+# ==========================================
+# IDE & EDITOR FILES
+# ==========================================
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# ==========================================
+# LOGS & TEMPORARY FILES
+# ==========================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
